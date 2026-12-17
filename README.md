@@ -33,15 +33,15 @@ This project examines how reported acceptance of wife-beating varies across educ
 
 ### Education
 
-![Education](portfolio_outputs/01_education_acceptance.png)
+![Education](01_education_acceptance.png)
 
 ### Age and Gender
 
-![Age and Gender](portfolio_outputs/04_age_gender_acceptance.png)
+![Age and Gender](04_age_gender_acceptance.png)
 
 ### Statistical Effect Sizes
 
-![Effect Sizes](portfolio_outputs/08_friedman_effect_sizes.png)
+![Effect Sizes](08_friedman_effect_sizes.png)
 
 ## Limitations
 
