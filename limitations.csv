@@ -1,0 +1,12 @@
+Limitation,Explanation
+Aggregated data,Observations represent subgroup percentages rather than individual survey responses.
+No individual-level profiles,Separate demographic dimensions cannot be combined to reconstruct individual respondents.
+Unweighted averages,Respondent sample sizes and survey weights are unavailable. Calculated means are not population-level prevalence estimates.
+Missing data,"Data availability differs across genders, countries and demographic categories."
+Complete-case selection,Matched comparisons exclude incomplete profiles. The included countries and subgroups may differ systematically from those excluded.
+Different survey years,Countries were surveyed between 2000 and 2018. The results do not represent current attitudes or same-year international comparisons.
+Country-level aggregation,Each country contributes one summary profile per statistical comparison. This reduces within-country dependence but does not eliminate all potential statistical dependence.
+Unmeasured confounding,"The analysis does not jointly control for income, education, cultural context, policy, residence or other potential confounders."
+Exploratory statistical tests,The additional education sign test and age-gender comparison were exploratory. Their p-values were not adjusted for multiple comparisons.
+Observational analysis,Statistical associations do not establish causal relationships.
+Attitudes rather than actual violence,"The outcome measures reported acceptance of wife-beating, not the actual incidence or prevalence of domestic violence."

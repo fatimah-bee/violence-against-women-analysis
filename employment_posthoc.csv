@@ -1,0 +1,4 @@
+Variable,Group_1,Group_2,Countries,Mean_Difference_pp,Statistic,P_Value,Rank_Biserial,Adjusted_P_Value,Significant
+Employment,Employed for cash,Employed for kind,68,-7.649264705882354,139.5,2.6966207796609345e-10,-0.881074168797954,2.100403386383517e-09,Yes
+Employment,Employed for cash,Unemployed,68,-1.0933823529411768,872.5,0.0959575020636662,-0.23397717295873574,0.0959575020636662,No
+Employment,Employed for kind,Unemployed,68,6.555882352941176,172.0,9.562320195792288e-10,0.8533674339300937,5.737392117475373e-09,Yes
